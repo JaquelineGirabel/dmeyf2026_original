@@ -1,0 +1,28 @@
+{
+  "strategy": "s2_estatica",
+  "copied_from": "s1_us10",
+  "hyperparameters": {
+    "num_leaves": 252,
+    "learning_rate": 0.01463454808006292,
+    "min_data_in_leaf": 42,
+    "feature_fraction": 0.6489050356246199,
+    "bagging_fraction": 0.8642280090307868
+  },
+  "num_rounds": 1054,
+  "share": 0.031,
+  "r": 0.1,
+  "train_months": [
+    201901,
+    201902,
+    201903,
+    201904,
+    201905,
+    201906,
+    201907,
+    201908,
+    201909,
+    201910
+  ],
+  "seconds_per_seed_10_months": 208.06479719979689,
+  "train_rows": 1286487
+}

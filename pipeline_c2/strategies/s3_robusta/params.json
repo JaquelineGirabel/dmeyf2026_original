@@ -1,0 +1,71 @@
+{
+  "strategy": "s3_robusta",
+  "r": 0.1,
+  "candidates": [
+    {
+      "trial": 99,
+      "hyperparameters": {
+        "num_leaves": 219,
+        "learning_rate": 0.01793929060681377,
+        "min_data_in_leaf": 29,
+        "feature_fraction": 0.6279216161040143,
+        "bagging_fraction": 0.878571201878977
+      },
+      "num_rounds": 482,
+      "search_auc": 0.9419128375849521,
+      "search_seconds": 104.55058875004761
+    },
+    {
+      "trial": 66,
+      "hyperparameters": {
+        "num_leaves": 227,
+        "learning_rate": 0.01369644582431361,
+        "min_data_in_leaf": 52,
+        "feature_fraction": 0.6765371144651412,
+        "bagging_fraction": 0.9134234173895674
+      },
+      "num_rounds": 588,
+      "search_auc": 0.9432587317563749,
+      "search_seconds": 123.86484520800877
+    },
+    {
+      "trial": 44,
+      "hyperparameters": {
+        "num_leaves": 241,
+        "learning_rate": 0.01823251853843797,
+        "min_data_in_leaf": 115,
+        "feature_fraction": 0.628737993858444,
+        "bagging_fraction": 0.9992077204257298
+      },
+      "num_rounds": 653,
+      "search_auc": 0.9436878221949083,
+      "search_seconds": 147.9261285000248
+    },
+    {
+      "trial": 75,
+      "hyperparameters": {
+        "num_leaves": 220,
+        "learning_rate": 0.013135161142211959,
+        "min_data_in_leaf": 20,
+        "feature_fraction": 0.6205714347467051,
+        "bagging_fraction": 0.9047783337850311
+      },
+      "num_rounds": 1040,
+      "search_auc": 0.9444262673355138,
+      "search_seconds": 179.1406049580546
+    },
+    {
+      "trial": 54,
+      "hyperparameters": {
+        "num_leaves": 252,
+        "learning_rate": 0.01463454808006292,
+        "min_data_in_leaf": 42,
+        "feature_fraction": 0.6489050356246199,
+        "bagging_fraction": 0.8642280090307868
+      },
+      "num_rounds": 1054,
+      "search_auc": 0.944527864248892,
+      "search_seconds": 236.55005491606425
+    }
+  ]
+}

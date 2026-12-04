@@ -1,0 +1,14 @@
+# datos de ejecución: no van al repositorio
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+tools/entradas_simuladas/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# el crudo de la competencia (711 MB) supera el límite de GitHub: se copia a mano a data/
+data/*.gz
+data/*.csv
+
