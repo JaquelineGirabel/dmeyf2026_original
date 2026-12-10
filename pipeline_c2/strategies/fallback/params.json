@@ -1,0 +1,28 @@
+{
+  "strategy": "fallback",
+  "copied_from": "base",
+  "hyperparameters": {
+    "num_leaves": 219,
+    "learning_rate": 0.01793929060681377,
+    "min_data_in_leaf": 29,
+    "feature_fraction": 0.6279216161040143,
+    "bagging_fraction": 0.878571201878977
+  },
+  "num_rounds": 482,
+  "share": 0.032,
+  "r": 0.1,
+  "train_months": [
+    201901,
+    201902,
+    201903,
+    201904,
+    201905,
+    201906,
+    201907,
+    201908,
+    201909,
+    201910
+  ],
+  "seconds_per_seed_10_months": 101.56222042501904,
+  "train_rows": 1286487
+}
