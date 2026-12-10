@@ -1,0 +1,43 @@
+# Qué se sube y qué no (ver README, "Repositorio: qué se sube").
+# Se suben los resultados del train de todas las estrategias, para que quien clone el repositorio no tenga que
+# reentrenar: con `main.py train` se recalculan solo las variables (sin entrenar nada) y todo lo demás se reutiliza.
+# Se ignora lo que se regenera solo, lo pesado que no hace falta y los datos de la cátedra.
+
+# ---- entorno ----
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# ---- datos de entrada y salida ----
+# el crudo pesa 711 MB (más que el límite de GitHub); los meses de input/ ya están en store/historia/
+data/*.gz
+data/*.csv
+input/*
+!input/.gitkeep
+tools/entradas_simuladas/
+# output/ sí se sube: son las listas entregadas (churn_<mes>.csv, unos 5 MB cada una)
+
+# ---- store ----
+# Se suben: historia/ (meses cargados y clases), referencia/ (calidad y PSI), offline/ (búsquedas y rolling de cada
+# estrategia), scores/ (predicciones), cuarentena/, pipeline.sqlite (corridas, alertas, métricas y la tabla offline
+# que usa el train para saber qué ya está hecho) y el modelo estático de S2.
+#
+# variables: 5,4 GB; las recalcula el primer paso de `main.py train` (variables_historia) a partir de historia/
+store/features/
+# modelos: se sube solo el de S2 (201901–201910, el respaldo de producción, que no se reentrena en producción).
+# Los mensuales los reentrena cada corrida del mes; los de prueba del train ya quedaron resumidos en los params.json.
+store/modelos/*/*
+!store/modelos/*/201901_201910_a9aa752608/
+# temporales y registros locales
+store/logs/
+store/duckdb_tmp/
+store/pipeline.db
+store/pipeline.sqlite-shm
+store/pipeline.sqlite-wal
+**/.*.tmp
+
+# ---- carpetas del modo prueba rápida (si existen) ----
+store_prueba/
+output_prueba/
+input_prueba/
